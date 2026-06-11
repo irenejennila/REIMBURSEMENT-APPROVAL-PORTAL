@@ -1,0 +1,12 @@
+# Ignore generated pdfs and signatures
+uploads/pdfs/*.pdf
+uploads/signatures/*.png
+
+# Ignore python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
